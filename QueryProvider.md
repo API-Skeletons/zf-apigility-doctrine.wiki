@@ -1,6 +1,8 @@
 A query provider returns an instance of a querybuilder.  This querybuilder is used to fetch the data to be acted on.  In order to verify the current user has authorization to act on this data add joins to the querybuilder until the user is authenticated.  For instance if a User can edit a UserAlbum record referenced to User then create a query builder like
 
 ```
+$user = $authenticationService->getIdentity();
+
 $queryBuilder = $this->getObjectManager()->createQueryBuilder();
 $queryBuilder->select('row')
     ->from($entityClass, 'row')
