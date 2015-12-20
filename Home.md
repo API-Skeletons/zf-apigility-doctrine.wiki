@@ -5,6 +5,23 @@ Installation of this repository is covered in the [README.md](https://github.com
 
 This documentation will cover how to use zf-apigility-doctrine.  The principle duty of an API is to serve, save, and delete data.
 
+Events
+------
+
+zf-apigility-doctrine expects [Doctrine Events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html) to be used and together manipulate the data.  The order of events are:
+
+* [QueryProvider](QueryProvider) runs
+* zf-apigility-doctrine fetches the entity
+* EVENT_*_PRE runs
+* zf-apigility-doctrine edits the entity
+* EVENT_*_POST runs
+* zf-apigility-doctrine commits
+* Doctrine PreUpdate runs
+* UnitOfWork is persisted
+* Doctrine PostUpdate runs
+
+There are other Doctrine events which are fired but this list is the working list for editing an entity.  Understanding these events you can authorize the user for the data, manipulate the data pre and post fetch and catch pre and post the database commit.  This should be all you need to run any data through your application/API.
+
 Serving Data
 ------------
 
