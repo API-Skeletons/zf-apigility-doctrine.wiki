@@ -8,7 +8,7 @@ This documentation will cover how to use zf-apigility-doctrine.  The principle d
 Serving Data
 ------------
 
-When data is served it must be authorized.  zf-apigility-doctrine provides a (QueryProvider)[QueryProvider] for this.  The Query Provider is ran before zf-apigility-doctrine tries to query the data.
+When data is served it must be authorized.  zf-apigility-doctrine provides a [QueryProvider](QueryProvider) for this.  The Query Provider is ran before zf-apigility-doctrine tries to query the data.
 
 Create Data
 -----------
