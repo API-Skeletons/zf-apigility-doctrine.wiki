@@ -1,4 +1,4 @@
-zf-apigility-doctrine Documentation
+Documentation
 ===================================
 
 Installation of this repository is covered in the [README.md](https://github.com/API-Skeletons/zf-apigility-doctrine/blob/master/README.md).  Authentication will not be addressed here.
